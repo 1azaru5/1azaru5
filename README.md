@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @1azaru5
-- 👀 I’m interested in programming 
-- 🌱 I’m currently learning web development
-- 💞️ I’m looking to collaborate on web projects
+- 👋 Hi, I’m Ebrima
+- 👀 I’m interested in programming and maths
+- 🌱 I’m currently learning embedded systems
+- 💞️ I’m looking to collaborate on embedded systems projects
 - 📫 How to reach me 
 
 <!---
